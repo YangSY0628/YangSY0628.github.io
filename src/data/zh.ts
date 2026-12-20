@@ -86,6 +86,10 @@ export const zh = {
   },
   publications: [
     {
+      title: "RSSS：从现实到仿真再到集群的可扩展纯视觉弹性编队导航",
+      venue: "arXiv 预印本 arXiv:2612.24555",
+    },
+    {
       title: "FabriVLA：面向精确多任务操作的轻量级视觉—语言—动作模型",
       venue: "arXiv 预印本 arXiv:2607.08575",
     },

@@ -103,6 +103,13 @@ export const publications: Array<{
 }> = [
   {
     year: "2026",
+    title: "RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation",
+    authors: "S. Yang, Z. Tao, B. Zhang, Z. Wang, Q. Li",
+    venue: "arXiv preprint arXiv:2612.24555",
+    paper: "https://arxiv.org/abs/2612.24555v1",
+  },
+  {
+    year: "2026",
     title: "FabriVLA: A Lightweight Vision-Language-Action Model for Precise Multi-Task Manipulation",
     authors: "S. Yang, B. Zhang, J. Zhang, Z. Tao, J. Guo, D. Ran, X. Bian, Q. Li",
     venue: "arXiv preprint arXiv:2607.08575",

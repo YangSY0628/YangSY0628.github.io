@@ -29,11 +29,6 @@ const getZhHighlight = (slug: string) => zh.highlights[slug as keyof typeof zh.h
     <section class="intro" aria-labelledby="page-title">
       <LanguageToggle />
       <div class="intro-copy">
-        <p class="eyebrow">
-          <span data-i18n data-en="Robotics · Autonomous Systems" data-zh={zh.profile.field}>
-            Robotics · Autonomous Systems
-          </span>
-        </p>
         <h1 id="page-title">
           <span data-i18n data-en={profile.name} data-zh={zh.profile.name}>{profile.name}</span>
         </h1>
@@ -61,7 +56,7 @@ const getZhHighlight = (slug: string) => zh.highlights[slug as keyof typeof zh.h
         >
           <a href={`mailto:${profile.email}`}>
             <SocialIcon name="email" />
-            <span data-i18n data-en="Email" data-zh={zh.common.email}>Email</span>
+            {profile.email}
           </a>
           <a href={profile.links.github} target="_blank" rel="noreferrer">
             <SocialIcon name="github" /> GitHub
@@ -70,7 +65,6 @@ const getZhHighlight = (slug: string) => zh.highlights[slug as keyof typeof zh.h
             <SocialIcon name="linkedin" /> LinkedIn
           </a>
         </div>
-        <p class="email-text">{profile.email}</p>
       </div>
 
       <img
@@ -160,15 +154,6 @@ const getZhHighlight = (slug: string) => zh.highlights[slug as keyof typeof zh.h
                       <source src={item.video} type="video/mp4" />
                     </video>
                     <div class="video-caption">
-                      <p>
-                        <span
-                          data-i18n
-                          data-en={item.eyebrow}
-                          data-zh={getZhHighlight(item.slug).eyebrow}
-                        >
-                          {item.eyebrow}
-                        </span>
-                      </p>
                       <h2>
                         <span data-i18n data-en={item.title} data-zh={getZhHighlight(item.slug).title}>
                           {item.title}
@@ -181,31 +166,9 @@ const getZhHighlight = (slug: string) => zh.highlights[slug as keyof typeof zh.h
                       >
                         {item.description}
                       </span>
-                      <strong data-i18n data-en="View project →" data-zh={zh.common.viewProject}>
-                        View project →
-                      </strong>
                     </div>
                   </a>
                 ))}
-                <article class="video-card video-placeholder">
-                  <div>
-                    <p class="item-meta">
-                      <span data-i18n data-en="More work" data-zh={zh.empty.moreWork}>More work</span>
-                    </p>
-                    <h2>
-                      <span data-i18n data-en="Next highlight" data-zh={zh.empty.nextHighlight}>
-                        Next highlight
-                      </span>
-                    </h2>
-                    <span
-                      data-i18n
-                      data-en="Another selected project will be added here."
-                      data-zh={zh.empty.nextHighlightDescription}
-                    >
-                      Another selected project will be added here.
-                    </span>
-                  </div>
-                </article>
               </div>
             ) : (
               <div class="empty-panel">
